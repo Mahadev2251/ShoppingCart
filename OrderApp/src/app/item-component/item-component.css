@@ -1,0 +1,22 @@
+.itemComponent {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#iName {
+    font-weight: bold;
+    color: red;
+    font-size: 1.5em;
+}
+
+#iPrice {
+    color: #28a745;
+    font-size: 1.2em;
+}
